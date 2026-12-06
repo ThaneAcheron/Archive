@@ -1,0 +1,5 @@
+﻿  FBullCowGame.cpp
+c:\users\thaneacheron\source\repos\unreal-cplusplus-journey\solution_02\bullcowgame\fbullcowgame.cpp(2): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  main.cpp
+  Generating Code...
+  BullCowGame.vcxproj -> C:\Users\ThaneAcheron\source\repos\Unreal-CPlusPlus-Journey\Solution_02\Debug\BullCowGame.exe
